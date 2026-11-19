@@ -1,27 +1,33 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1E3FAE&height=180&section=header&text=Kim%20MiYoung&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Backend%20Developer&descSize=18&descAlignY=58" width="100%" />
 
-<!--
-**mykim1024/mykim1024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+대용량 데이터의 조회·수집 병목을 직접 측정하고 단계적으로 개선해 온 백엔드 개발자입니다.<br/>
+공공·보안 관제 도메인에서 공간 데이터, IoT 센서, 실시간 알람 시스템을 개발하고 운영했습니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![header](https://capsule-render.vercel.app/api?type=blur&color=FFD43B&height=120&section=header&text=%F0%9F%90%AF%20Backend%20Developer%20%7C%20Passion%20like%20the%20KIA%20Tigers&fontSize=25&fontAlignY=40)
+<br/>
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> <br> 
-    <div style="margin: ; text-align: left;" "text-align: left;"> <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white">
-          <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white">
-          <img src="https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=Javascript&logoColor=white">
-          <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=MariaDB&logoColor=white">
-          <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
-          <br/><img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=white">
-    </div>
+**실무**<br/>
+<img src="https://img.shields.io/badge/Java-1E3FAE?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Boot-1E3FAE?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/MyBatis-1E3FAE?style=flat-square" />
+<img src="https://img.shields.io/badge/PostgreSQL-1E3FAE?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostGIS-1E3FAE?style=flat-square" />
+<img src="https://img.shields.io/badge/Linux-1E3FAE?style=flat-square&logo=linux&logoColor=white" />
+
+**사이드 프로젝트**<br/>
+<img src="https://img.shields.io/badge/JPA-5A6B8C?style=flat-square&logo=hibernate&logoColor=white" />
+<img src="https://img.shields.io/badge/QueryDSL-5A6B8C?style=flat-square" />
+<img src="https://img.shields.io/badge/Redis-5A6B8C?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-5A6B8C?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/JUnit5-5A6B8C?style=flat-square&logo=junit5&logoColor=white" />
+
+<br/>
+
+[**kbok**](https://github.com/mykim1024/kbok) · KBO 선수 기록을 순위와 리그 평균으로 해석해주는 API 서버
+
+<br/>
+
+📫 asdf6812279@gmail.com
+
 </div>
