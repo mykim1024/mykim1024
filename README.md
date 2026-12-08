@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1E3FAE&height=180&section=header&text=Kim%20MiYoung&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Backend%20Developer&descSize=18&descAlignY=58" width="100%" />
+<img src="./header.svg" width="100%" alt="Kim MiYoung · Backend Developer" />
 
 <div align="center">
 
@@ -8,23 +8,25 @@
 <br/>
 
 **실무**<br/>
-<img src="https://img.shields.io/badge/Java-1E3FAE?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Boot-1E3FAE?style=flat-square&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/MyBatis-1E3FAE?style=flat-square" />
-<img src="https://img.shields.io/badge/PostgreSQL-1E3FAE?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostGIS-1E3FAE?style=flat-square" />
-<img src="https://img.shields.io/badge/Linux-1E3FAE?style=flat-square&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-1B1B1B?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Boot-1B1B1B?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/MyBatis-1B1B1B?style=flat-square" />
+<img src="https://img.shields.io/badge/PostgreSQL-1B1B1B?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostGIS-1B1B1B?style=flat-square" />
+<img src="https://img.shields.io/badge/Linux-1B1B1B?style=flat-square&logo=linux&logoColor=white" />
 
 **사이드 프로젝트**<br/>
-<img src="https://img.shields.io/badge/JPA-5A6B8C?style=flat-square&logo=hibernate&logoColor=white" />
-<img src="https://img.shields.io/badge/QueryDSL-5A6B8C?style=flat-square" />
-<img src="https://img.shields.io/badge/Redis-5A6B8C?style=flat-square&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-5A6B8C?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/JUnit5-5A6B8C?style=flat-square&logo=junit5&logoColor=white" />
+<img src="https://img.shields.io/badge/JPA-C8102E?style=flat-square&logo=hibernate&logoColor=white" />
+<img src="https://img.shields.io/badge/QueryDSL-C8102E?style=flat-square" />
+<img src="https://img.shields.io/badge/Redis-C8102E?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-C8102E?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/JUnit5-C8102E?style=flat-square&logo=junit5&logoColor=white" />
+<img src="https://img.shields.io/badge/Thymeleaf-C8102E?style=flat-square&logo=thymeleaf&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS%20EC2-C8102E?style=flat-square&logo=amazonec2&logoColor=white" />
 
 <br/>
 
-[**kbok**](https://github.com/mykim1024/kbok) · KBO 선수 기록을 순위와 리그 평균으로 해석해주는 API 서버
+[**kbok**](https://github.com/mykim1024/kbok) · KBO 선수 기록을 순위와 리그 평균으로 해석해주는 서비스 · [바로가기](http://13.124.107.179/)
 
 <br/>
 
