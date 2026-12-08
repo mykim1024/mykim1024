@@ -1,4 +1,4 @@
-<img src="./header.svg" width="100%" alt="Kim MiYoung · Backend Developer" />
+<img src="header.png" width="100%" alt="Kim MiYoung · Backend Developer" />
 
 <div align="center">
 
